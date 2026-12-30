@@ -52,23 +52,23 @@ const pairs = s => new Map(s.trim().split(/\s+/).map(p => { const [a, ...b] = p.
 /* ---------- Vocabulary (english:spanish, _ = space) ---------- */
 const MASC = pairs(`man:hombre boy:niño child:niño baby:bebé friend:amigo father:padre dad:papá brother:hermano son:hijo uncle:tío cousin:primo grandfather:abuelo grandpa:abuelo neighbor:vecino teacher:profesor student:estudiante doctor:médico nurse:enfermero worker:trabajador developer:desarrollador player:jugador husband:esposo king:rey
 home:hogar building:edificio room:cuarto bedroom:dormitorio bathroom:baño floor:piso ceiling:techo garden:jardín desk:escritorio television:televisor tv:televisor sofa:sofá roof:techo mirror:espejo clock:reloj phone:teléfono screen:monitor keyboard:teclado mouse:ratón server:servidor browser:navegador software:software hardware:hardware program:programa code:código file:archivo data:datos email:correo message:mensaje video:video internet:internet website:sitio_web
-book:libro notebook:cuaderno pencil:lápiz pen:bolígrafo paper:papel test:examen exam:examen project:proyecto subject:tema knowledge:conocimiento language:idioma word:palabra_escrita breakfast:desayuno lunch:almuerzo food:alimento bread:pan chicken:pollo fish:pescado egg:huevo cheese:queso rice:arroz chocolate:chocolate coffee:café tea:té juice:jugo sugar:azúcar
+book:libro notebook:cuaderno pencil:lápiz pen:bolígrafo paper:papel test:examen exam:examen project:proyecto subject:tema knowledge:conocimiento language:idioma breakfast:desayuno lunch:almuerzo food:alimento bread:pan chicken:pollo fish:pescado egg:huevo cheese:queso rice:arroz chocolate:chocolate coffee:café tea:té juice:jugo sugar:azúcar
 animal:animal dog:perro cat:gato bird:pájaro horse:caballo pig:cerdo duck:pato rabbit:conejo lion:león tiger:tigre bear:oso elephant:elefante monkey:mono shark:tiburón dolphin:delfín wolf:lobo fox:zorro
 place:lugar town:pueblo country:país road:camino park:parque restaurant:restaurante hospital:hospital bank:banco airport:aeropuerto hotel:hotel river:río lake:lago forest:bosque ocean:océano sea:mar museum:museo market:mercado office:despacho bridge:puente
-game:juego level:nivel score:puntaje point:punto enemy:enemigo character:personaje map:mapa item:objeto weapon:arma_de_combate damage:daño power:poder team:equipo car:carro bus:autobús train:tren plane:avión airplane:avión boat:bote ship:barco truck:camión taxi:taxi trip:viaje journey:viaje
-shoe:zapato sock:calcetín hat:sombrero coat:abrigo dress:vestido world:mundo sun:sol sky:cielo tree:árbol fire:fuego ice:hielo weather:clima wind:viento day:día morning:amanecer year:año month:mes second:segundo minute:minuto time:tiempo problem:problema idea:concepto money:dinero job:trabajo work:trabajo movie:película_de_cine song:tema_musical dream:sueño heart:corazón head:cabeza_humana eye:ojo arm:brazo foot:pie finger:dedo body:cuerpo name:nombre gift:regalo number:número`);
+game:juego level:nivel score:puntaje point:punto enemy:enemigo character:personaje map:mapa item:objeto weapon:arma damage:daño power:poder team:equipo car:carro bus:autobús train:tren plane:avión airplane:avión boat:bote ship:barco truck:camión taxi:taxi trip:viaje journey:viaje
+shoe:zapato sock:calcetín hat:sombrero coat:abrigo dress:vestido world:mundo sun:sol sky:cielo tree:árbol fire:fuego ice:hielo weather:clima wind:viento day:día morning:amanecer year:año month:mes second:segundo minute:minuto time:tiempo problem:problema idea:concepto money:dinero job:trabajo work:trabajo dream:sueño heart:corazón eye:ojo arm:brazo foot:pie finger:dedo body:cuerpo name:nombre gift:regalo number:número`);
 const FEM = pairs(`person:persona woman:mujer girl:niña family:familia mother:madre mom:mamá sister:hermana daughter:hija aunt:tía grandmother:abuela grandma:abuela wife:esposa queen:reina
 house:casa kitchen:cocina bed:cama chair:silla table:mesa door:puerta window:ventana wall:pared key:llave light:luz lamp:lámpara school:escuela class:clase classroom:aula lesson:lección homework:tarea question:pregunta answer:respuesta library:biblioteca science:ciencia math:matemática history:historia education:educación
 water:agua dinner:cena meal:comida apple:manzana banana:banana meat:carne beef:res milk:leche pasta:pasta pizza:pizza burger:hamburguesa hamburger:hamburguesa cake:torta cookie:galleta candy:golosina fruit:fruta vegetable:verdura soup:sopa salad:ensalada salt:sal
 cow:vaca sheep:oveja goat:cabra snake:serpiente frog:rana turtle:tortuga whale:ballena bee:abeja butterfly:mariposa spider:araña
 city:ciudad street:calle store:tienda shop:tienda station:estación beach:playa mountain:montaña island:isla church:iglesia technology:tecnología computer:computadora network:red application:aplicación app:aplicación folder:carpeta password:contraseña account:cuenta camera:cámara photo:foto image:imagen programming:programación
-mission:misión armor:armadura health:salud speed:velocidad victory:victoria defeat:derrota bike:bicicleta bicycle:bicicleta motorcycle:motocicleta shirt:camisa jacket:chaqueta skirt:falda clothes:ropa clothing:ropa earth:Tierra moon:luna star:estrella flower:flor rain:lluvia snow:nieve storm:tormenta cloud:nube temperature:temperatura night:noche afternoon:tarde evening:tarde week:semana hour:hora music:música hand:mano mouth:boca nose:nariz life:vida love_:amor thing:cosa way:manera`);
+mission:misión armor:armadura health:salud speed:velocidad victory:victoria defeat:derrota bike:bicicleta bicycle:bicicleta motorcycle:motocicleta shirt:camisa jacket:chaqueta skirt:falda clothes:ropa clothing:ropa earth:Tierra moon:luna star:estrella flower:flor rain:lluvia snow:nieve storm:tormenta cloud:nube temperature:temperatura night:noche afternoon:tarde evening:tarde week:semana hour:hora music:música hand:mano mouth:boca nose:nariz life:vida thing:cosa way:manera movie:película_de_cine head:cabeza word:palabra song:canción`);
 const ADJ = pairs(`big:grande large:grande small:pequeño little:pequeño good:bueno bad:malo happy:feliz sad:triste fast:rápido slow:lento new:nuevo old:viejo easy:fácil hard:difícil difficult:difícil beautiful:hermoso pretty:bonito ugly:feo strong:fuerte weak:débil smart:inteligente stupid:tonto silly:tonto funny:gracioso serious:serio kind:amable nice:agradable angry:enojado scared:asustado afraid:asustado excited:emocionado bored:aburrido boring:aburrido hungry:hambriento thirsty:sediento tired:cansado busy:ocupado free:libre important:importante different:diferente same:mismo right:correcto wrong:incorrecto true:verdadero false:falso real:real fake:falso dark:oscuro bright:brillante hot:caliente cold:frío warm:cálido clean:limpio dirty:sucio full:lleno empty:vacío long:largo short:corto tall:alto high:alto low:bajo young:joven safe:seguro dangerous:peligroso great:genial awesome:increíble amazing:increíble cool:genial red:rojo blue:azul green:verde yellow:amarillo black:negro white:blanco pink:rosado orange:anaranjado purple:morado brown:marrón gray:gris rich:rico poor:pobre sick:enfermo ready:listo sure:seguro quiet:tranquilo loud:ruidoso heavy:pesado cheap:barato expensive:caro favorite:favorito interesting:interesante perfect:perfecto`);
 const OTHER = pairs(`hello:hola hi:hola hey:hola goodbye:adiós bye:adiós yes:sí no:no not:no please:por_favor thanks:gracias sorry:perdón welcome:bienvenido maybe:quizás probably:probablemente really:realmente very:muy too:también also:también just:solo only:solo and:y or:o but:pero because:porque if:si with:con without:sin for:para from:de of:de to:a in:en on:en at:en about:sobre under:debajo_de near:cerca_de then:entonces now:ahora later:después before:antes after:después always:siempre never:nunca sometimes:a_veces usually:normalmente often:a_menudo already:ya still:todavía soon:pronto today:hoy tomorrow:mañana yesterday:ayer more:más less:menos here:aquí there:allí everywhere:en_todas_partes together:juntos alone:solo well:bien
 what:qué who:quién where:dónde when:cuándo why:por_qué how:cómo which:cuál something:algo anything:cualquier_cosa nothing:nada everything:todo someone:alguien anyone:cualquiera everyone:todos nobody:nadie
 me:me you:tú him:él her:ella us:nosotros them:ellos zero:cero one:uno two:dos three:tres four:cuatro five:cinco six:seis seven:siete eight:ocho nine:nueve ten:diez eleven:once twelve:doce thirteen:trece fourteen:catorce fifteen:quince sixteen:dieciséis seventeen:diecisiete eighteen:dieciocho nineteen:diecinueve twenty:veinte thirty:treinta forty:cuarenta fifty:cincuenta hundred:cien thousand:mil`);
 /* verb:infinitive[:stem change] */
-const VERB = pairs(`be:ser work:trabajar live:vivir play:jugar:ue learn:aprender study:estudiar eat:comer drink:beber go:ir come:venir:ie run:correr walk:caminar sleep:dormir:ue read:leer write:escribir draw:dibujar make:hacer do:hacer build:construir create:crear fix:arreglar change:cambiar start:empezar:ie finish:terminar stop:parar try:intentar help:ayudar use:usar open:abrir close:cerrar:ie find:encontrar:ue give:dar take:tomar get:obtener bring:traer buy:comprar sell:vender pay:pagar know:saber think:pensar:ie see:ver look:mirar watch:ver listen:escuchar hear:oír say:decir tell:decir remember:recordar:ue forget:olvidar wait:esperar move:mover:ue turn:girar break:romper choose:elegir:i win:ganar lose:perder:ie speak:hablar talk:hablar want:querer:ie need:necesitar love:amar like:gustar have:tener:ie can:poder:ue understand:entender:ie cook:cocinar swim:nadar sing:cantar dance:bailar travel:viajar call:llamar ask:preguntar answer:responder send:enviar:í feel:sentir:ie leave:salir put:poner drive:conducir fly:volar:ue count:contar:ue return:volver:ue believe:creer show:mostrar:ue clean:limpiar wash:lavar teach:enseñar design:diseñar code:programar paint:pintar jump:saltar laugh:reír cry:llorar visit:visitar enjoy:disfrutar practice:practicar look_for:buscar search:buscar save:guardar begin:empezar:ie rest:descansar dream:soñar:ue`);
+const VERB = pairs(`be:ser work:trabajar live:vivir play:jugar:ue learn:aprender study:estudiar eat:comer drink:beber go:ir come:venir:ie run:correr walk:caminar sleep:dormir:ue read:leer write:escribir draw:dibujar make:hacer do:hacer build:construir create:crear fix:arreglar change:cambiar start:empezar:ie finish:terminar stop:parar try:intentar help:ayudar use:usar open:abrir close:cerrar:ie find:encontrar:ue give:dar take:tomar get:obtener:ie bring:traer buy:comprar sell:vender pay:pagar know:saber think:pensar:ie see:ver look:mirar watch:ver listen:escuchar hear:oír say:decir:i tell:decir:i remember:recordar:ue forget:olvidar wait:esperar move:mover:ue turn:girar break:romper choose:elegir:i win:ganar lose:perder:ie speak:hablar talk:hablar want:querer:ie need:necesitar love:amar like:gustar have:tener:ie can:poder:ue understand:entender:ie cook:cocinar swim:nadar sing:cantar dance:bailar travel:viajar call:llamar ask:preguntar answer:responder send:enviar:í feel:sentir:ie leave:salir put:poner drive:conducir fly:volar:ue count:contar:ue return:volver:ue believe:creer show:mostrar:ue clean:limpiar wash:lavar teach:enseñar design:diseñar code:programar paint:pintar jump:saltar laugh:reír cry:llorar visit:visitar enjoy:disfrutar practice:practicar look_for:buscar search:buscar save:guardar begin:empezar:ie rest:descansar dream:soñar:ue`);
 const PAST = pairs(`went:go ate:eat drank:drink came:come ran:run slept:sleep wrote:write drew:draw made:make did:do built:build found:find gave:give took:take got:get brought:bring bought:buy sold:sell paid:pay knew:know thought:think saw:see heard:hear said:say told:tell forgot:forget broke:break chose:choose won:win lost:lose spoke:speak had:have understood:understand swam:swim sang:sing sent:send felt:feel left:leave drove:drive flew:fly taught:teach began:begin could:can`);
 
 /* ---------- Whole phrases ---------- */
@@ -86,10 +86,11 @@ const PHRASE = new Map(Object.entries({
 const PRON = { i:0, you:1, he:2, she:2, it:2, we:3, they:4 };
 const CLITIC = { me:'me', you:'te', him:'lo', her:'la', it:'lo', us:'nos', them:'los' };
 const AUX = 'do does did will can could am is are was were'.split(' ');
-const WH = { what:'qué', where:'dónde', when:'cuándo', why:'por qué', how:'cómo', who:'quién', which:'cuál' };
-const DET = { the:['el','la','los','las'], a:['un','una','unos','unas'], an:['un','una','unos','unas'], this:['este','esta','estos','estas'], these:['este','esta','estos','estas'],
+const table = o => Object.assign(Object.create(null), o);
+const WH = table({ what:'qué', where:'dónde', when:'cuándo', why:'por qué', how:'cómo', who:'quién', which:'cuál' });
+const DET = table({ the:['el','la','los','las'], a:['un','una','unos','unas'], an:['un','una','unos','unas'], this:['este','esta','estos','estas'], these:['este','esta','estos','estas'],
   that:['ese','esa','esos','esas'], those:['ese','esa','esos','esas'], my:['mi','mi','mis','mis'], your:['tu','tu','tus','tus'], his:['su','su','sus','sus'], her:['su','su','sus','sus'],
-  its:['su','su','sus','sus'], their:['su','su','sus','sus'], our:['nuestro','nuestra','nuestros','nuestras'], some:['algún','alguna','algunos','algunas'], many:['muchos','muchas','muchos','muchas'], every:['cada','cada','cada','cada'] };
+  its:['su','su','sus','sus'], their:['su','su','sus','sus'], our:['nuestro','nuestra','nuestros','nuestras'], some:['algún','alguna','algunos','algunas'], many:['muchos','muchas','muchos','muchas'], every:['cada','cada','cada','cada'] });
 const full = s => s.split(' ');
 const PRESENT = { ser:full('soy eres es somos son'), estar:full('estoy estás está estamos están'), ir:full('voy vas va vamos van'), 'oír':full('oigo oyes oye oímos oyen'), construir:full('construyo construyes construye construimos construyen'), 'reír':full('río ríes ríe reímos ríen') };
 const YO = { hacer:'hago', poner:'pongo', salir:'salgo', traer:'traigo', tener:'tengo', venir:'vengo', decir:'digo', ver:'veo', saber:'sé', dar:'doy', obtener:'obtengo', elegir:'elijo', conducir:'conduzco' };
@@ -134,6 +135,7 @@ const infinitive = key => VERB.get(key).split(':')[0];
 function parseVerb(w) {
   if (!w) return null;
   if (VERB.has(w)) return { key:w, tense:'present' };
+  if (w === 'has') return { key:'have', tense:'present' };
   if (PAST.has(w)) return { key:PAST.get(w), tense:'past' };
   const tries = [
     [/ies$/, ['y'], 'present'], [/es$/, [''], 'present'], [/s$/, [''], 'present'],
@@ -157,7 +159,7 @@ function noun(w) {
     if (many && base === w) continue;
     for (const [list, g] of [[MASC, 0], [FEM, 1]]) if (list.has(base)) {
       const es = list.get(base);
-      return { es: many ? es.split(' ').map(x => x === 'de' ? x : plural(x)).join(' ') : es, g, pl: many };
+      return { es: many ? es.split(' ').map((x, i, a) => i === 0 || (!a.includes('de') && x !== 'web') ? plural(x) : x).join(' ') : es, g, pl: many };
     }
   }
   return null;
@@ -167,8 +169,8 @@ function agree(es, g, pl) {
   return pl ? plural(es) : es;
 }
 
-let unknown, total;
-const miss = w => { if (/[a-z]/i.test(w)) unknown.add(w); return w; };
+let unknown, total, missed;
+const miss = w => { if (/[a-z]/i.test(w)) { unknown.add(w); missed++; } return w; };
 
 /* Translate a chunk with no subject/verb structure */
 function chunk(words, article) {
@@ -176,7 +178,8 @@ function chunk(words, article) {
   let pl = false, group = [], det = null;
   const flush = (n) => {
     const g = n ? n.g : 0, many = n ? n.pl : false;
-    const d = det ? DET[det][g + (many ? 2 : 0)] : article && n ? DET.the[g + (many ? 2 : 0)] : null;
+    let d = det ? DET[det][g + (many ? 2 : 0)] : article && n ? DET.the[g + (many ? 2 : 0)] : null;
+    if (n && /^armas?$/.test(n.es) && !many) d = { la:'el', una:'un', esta:'este', esa:'ese' }[d] || d; // el arma
     const adjs = group.map(a => ADJ.has(a) ? agree(ADJ.get(a), g, many) : OTHER.get(a));
     out.push(...[d, n && n.es, ...adjs].filter(Boolean));
     if (n) pl = many;
@@ -199,40 +202,52 @@ function chunk(words, article) {
   return { text: out.join(' ').replace(/\ba el\b/g, 'al').replace(/\bde el\b/g, 'del'), pl };
 }
 
+const PLACES = 'in at on here there near under'.split(' ');
+const STATES = 'happy sad angry excited bored tired busy sick ready full empty dirty clean free'.split(' ');
+
+const PEOPLE = 'profesor médico enfermero trabajador desarrollador jugador amigo niño vecino primo'.split(' ');
+const feminine = t => t.split(' ').map(x => x === 'un' ? 'una' : x.replace(/o(s?)$/, 'a$1').replace(/or$/, 'ora').replace(/ores$/, 'oras')).join(' ');
+
 /* Subject + auxiliaries + verb. Returns null if it is not a sentence */
 function clause(words, question) {
   let w = [...words], wh = '', aux = '', neg = false;
   if (WH[w[0]]) wh = WH[w.shift()];
   if (AUX.includes(w[0])) aux = w.shift();
   if (w[0] === 'not') { neg = true; w.shift(); }
-  let subject = '', p = -1, g = 0, pl = false, there = false;
+  let subject = '', p = -1, g = 0, pl = false, there = false, isNoun = false;
   if (w[0] in PRON && Object.hasOwn(PRON, w[0])) {
     const s = w.shift();
     p = PRON[s]; g = s === 'she' ? 1 : 0; pl = p > 2;
     subject = { he:'él', she:'ella', they:'ellos' }[s] || '';
   } else {
-    const at = w.findIndex((x, i) => i > 0 && (AUX.includes(x) || (parseVerb(x) && !noun(x))));
+    const at = w.findIndex((x, i) => i > 0 && (AUX.includes(x) || (parseVerb(x) && (!noun(x) || noun(w[i - 1])))));
     const end = at > 0 ? at : aux ? w.length : -1;
     if (end > 0 && (DET[w[0]] || noun(w[0]))) {
       const part = w.splice(0, end), n = part.map(noun).find(Boolean);
       const np = chunk(part);
-      subject = np.text; pl = np.pl; p = pl ? 4 : 2; g = n ? n.g : 0;
+      subject = np.text; isNoun = true; pl = np.pl; p = pl ? 4 : 2; g = n ? n.g : 0;
     } else if (w[0] === 'there') { w.shift(); p = 2; there = true; }
     else return null;
   }
-  if (!aux && AUX.includes(w[0])) aux = w.shift();
+  // "do" is an auxiliary only when a verb follows it; otherwise it is the main verb
+  const next = w.slice(1).find(x => !['not','never','always','also','really'].includes(x));
+  if (!aux && AUX.includes(w[0]) && (!['do','does','did'].includes(w[0]) || parseVerb(next))) aux = w.shift();
   while (['not', 'never', 'always', 'also', 'really'].includes(w[0])) {
     const a = w.shift();
     if (a === 'not') neg = true; else subject += ' ' + OTHER.get(a);
   }
-  const be = ['am','is','are','was','were'].includes(aux) || w[0] === 'be';
+  const modal = aux === 'can' || aux === 'could';
+  const be = !modal && (['am','is','are','was','were'].includes(aux) || w[0] === 'be');
   let tense = ['was','were','did','could'].includes(aux) ? 'past' : aux === 'will' ? 'future' : 'present';
   const no = neg ? 'no ' : '';
   const lead = question ? '' : subject;
   const join = (...x) => (question ? [wh, ...x, wh === '' ? '' : '', question ? subjectNoun : ''] : [lead, ...x]).filter(Boolean).join(' ');
   const subjectNoun = ['él','ella','ellos',''].includes(subject.trim()) ? '' : subject;
 
-  if (there && be) return join(no + (tense === 'past' ? 'había' : 'hay'), chunk(w).text);
+  if (there && be) {
+    if (w[0] === 'be') w.shift();
+    return join(no + ({ past:'había', future:'habrá' }[tense] || 'hay'), chunk(w).text);
+  }
 
   if (be) {
     if (w[0] === 'be') w.shift();
@@ -246,16 +261,21 @@ function clause(words, question) {
     const ser = () => tense === 'past' ? full('era eras era éramos eran')[p] : conjugate('be', p, tense);
     const have = () => tense === 'past' ? full('tenía tenías tenía teníamos tenían')[p] : conjugate('have', p, tense);
     const last = w[w.length - 1];
-    if (last === 'old' && w[w.length - 2] === 'years') return join(no + have(), chunk(w.slice(0, -3)).text, 'años');
+    if (last === 'old' && w[w.length - 2] === 'years') return join(no + have(), chunk(w.slice(0, -2)).text, 'años');
     const feel = { hungry:'hambre', thirsty:'sed', cold:'frío', hot:'calor', scared:'miedo', afraid:'miedo' }[last];
     if (feel && w.length < 3) return join(no + have(), w.length > 1 ? (feel === 'sed' || feel === 'hambre' ? 'mucha' : 'mucho') : '', feel);
     if (ADJ.has(last) && w.every(x => ADJ.has(x) || x === 'very' || x === 'so' || x === 'too')) {
-      const state = 'happy sad angry excited bored tired busy sick ready full empty dirty clean free'.split(' ').includes(last);
+      const state = STATES.includes(last);
       return join(no + (state ? estar() : ser()), ...w.map(x => ADJ.has(x) ? agree(ADJ.get(x), g, pl) : 'muy'));
     }
-    if (!w.length || ['in','at','on','here','there','near','under'].includes(w[0])) return join(no + estar(), chunk(w).text);
-    const np = DET[w[0]] && ['a','an'].includes(w[0]) ? w.slice(1) : w;
-    return join(no + ser(), chunk(np).text);
+    if (!w.length || PLACES.includes(w[0])) {
+      const identity = !w.length && ['quién','qué','cuál','cuándo'].includes(wh); // identity and event time take ser
+      return join(no + (identity ? ser() : estar()), chunk(w).text);
+    }
+    const np = ['a','an'].includes(w[0]) && w.length === 2 ? w.slice(1) : w; // "a good teacher" keeps its article
+    let text = chunk(np).text;
+    if (g === 1 && np.some(x => PEOPLE.includes(noun(x)?.es.replace(/(es|s)$/, '')) || PEOPLE.includes(noun(x)?.es))) text = feminine(text);
+    return join(no + ser(), text);
   }
 
   const v = parseVerb(w.shift());
@@ -268,14 +288,19 @@ function clause(words, question) {
     const to = w[0] === 'to' && parseVerb(w[1]);
     const thing = to ? { text: [infinitive(to.key), chunk(w.slice(2)).text].join(' '), pl:false } : chunk(w, !DET[w[0]]);
     const base = key === 'like' ? (tense === 'past' ? 'gustaba' : tense === 'future' ? 'gustará' : 'gusta') : (tense === 'past' ? 'encantaba' : tense === 'future' ? 'encantará' : 'encanta');
-    const prefix = subject && !question && p === 2 ? 'a ' + subject : '';
-    return [wh, prefix, no + who, thing.pl ? (base.endsWith('á') ? base + 'n' : base + 'n') : base, thing.text].filter(Boolean).join(' ');
+    const prefix = isNoun ? ('a ' + subject).replace(/^a el\b/, 'al') : subject && !question && p === 2 ? 'a ' + subject : '';
+    return [wh, prefix, no + who, thing.pl ? base + 'n' : base, thing.text].filter(Boolean).join(' ');
   }
 
   let clitic = '';
   const takeClitic = () => { if (Object.hasOwn(CLITIC, w[0]) && !noun(w[1] || '')) clitic = CLITIC[w.shift()] + ' '; };
   let main;
-  if (aux === 'can' || aux === 'could') {
+  if (modal && key === 'be') {
+    const estarBe = !w.length || PLACES.includes(w[0]) || STATES.includes(w[w.length - 1]);
+    const rest = w.length && w.every(x => ADJ.has(x)) ? w.map(x => agree(ADJ.get(x), g, pl)).join(' ') : chunk(w).text;
+    return join(no + conjugate('can', p, tense), there ? 'haber' : estarBe ? 'estar' : 'ser', rest);
+  }
+  if (modal) {
     takeClitic();
     main = [no + clitic + conjugate('can', p, tense), infinitive(key)];
   } else if (['want','need','have'].includes(key) && w[0] === 'to' && parseVerb(w[1])) {
@@ -300,8 +325,8 @@ const expand = s => s.replace(/[’‘]/g, "'")
 
 function part(text, question) {
   const named = text.match(/^\s*my name is\s+(.+)$/i);
-  if (named) return 'me llamo ' + named[1].trim();
-  const words = text.toLowerCase().match(/[\p{L}\p{N}']+/gu);
+  if (named) { total += text.trim().split(/\s+/).length; return 'me llamo ' + named[1].trim(); }
+  const words = text.toLowerCase().match(/\p{N}+(?:[.,]\p{N}+)*(?![\p{L}'])|[\p{L}\p{N}']+/gu);
   if (!words) return text.trim();
   total += words.length;
   const joined = words.join(' ');
@@ -311,22 +336,24 @@ function part(text, question) {
     total -= words.length - 1;
     return OTHER.get(first) + (/^(hello|hi|hey|yes|no)$/.test(first) ? ', ' : ' ') + part(words.slice(1).join(' '), question);
   }
-  return clause(words, question) ?? chunk(words).text;
+  const before = missed, sentence = clause(words, question);
+  if (sentence !== null) return sentence;
+  missed = before;
+  return chunk(words).text;
 }
 
 function translate(text) {
-  unknown = new Set(); total = 0;
-  return expand(text).split('\n').map(line => (line.match(/[^.!?]+[.!?]*|[.!?]+/g) || []).map(sentence => {
+  unknown = new Set(); total = 0; missed = 0;
+  return expand(text).split('\n').map(line => (line.match(/(?:\d\.\d|[^.!?])+[.!?]*|[.!?]+/g) || []).map(sentence => {
     const [, body, mark] = sentence.trim().match(/^(.*?)([.!?]*)$/);
     const question = mark.includes('?'), excl = mark.includes('!');
-    const pieces = body.split(/,|\s+(?=(?:but|because)\b)/i).filter(x => x.trim());
+    const pieces = body.split(/(?<!\d),|,(?!\d)|\s+(?=(?:but|because)\b)/i).filter(x => x.trim());
     const done = pieces.map((x, i) => {
-      let t = part(x, question && i === pieces.length - 1).replace(/[¿?]/g, '');
-      if (question && i === pieces.length - 1) t = '¿' + t + '?';
-      return t;
+      const wrap = question && i === pieces.length - 1, t = part(x, wrap);
+      return wrap ? '¿' + t.replace(/[¿?]/g, '') + '?' : t;
     });
     let out = done.join(', ');
-    if (excl) out = '¡' + out + '!'; else if (!question) out += mark;
+    if (excl) out = '¡' + out + '!'; else if (!question && !out.endsWith('?')) out += mark;
     return out.replace(/\p{L}/u, c => c.toUpperCase());
   }).join(' ')).join('\n');
 }
@@ -342,7 +369,7 @@ function run() {
   output.classList.toggle('empty', !text);
   if (!text) { output.textContent = EMPTY; $('score').textContent = '—'; $('check').textContent = 'Unknown words will be listed here.'; return; }
   output.textContent = translate(text);
-  $('score').textContent = total ? Math.max(0, Math.round(100 * (1 - unknown.size / total))) + '%' : '—';
+  $('score').textContent = total ? Math.max(0, Math.round(100 * (1 - missed / total))) + '%' : '—';
   $('check').textContent = unknown.size ? 'Not in the dictionary: ' + [...unknown].join(', ') : 'All words recognized. Grammar can still be wrong, so check important text.';
 }
 const count = () => $('counter').textContent = `${input.value.length} character${input.value.length === 1 ? '' : 's'}`;
